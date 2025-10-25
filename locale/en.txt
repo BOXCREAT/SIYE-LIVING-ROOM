@@ -1,0 +1,14 @@
+#: locale=en
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 3
+
+## Media
+
+### Title
+panorama_11DCA0BC_1AC7_B76B_41AF_257372FC4461.label = V1
+panorama_13041861_1AC7_B71A_41B0_0907A863392F.label = V2
